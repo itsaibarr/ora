@@ -1,0 +1,20 @@
+# Environment secrets — never commit
+.env
+.env.local
+.env.*.local
+.env.supabase-secrets
+
+# Dependencies
+node_modules/
+
+# Expo
+apps/mobile/.expo/
+apps/mobile/dist/
+
+# Build output
+dist/
+build/
+.next/
+
+# OS
+.DS_Store
